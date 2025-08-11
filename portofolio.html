@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portofolio - Putri Nabila</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MyProfile</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html">Profil</a>
+            <a href="galery.html">Galeri</a>
+            <a href="portofolio.html">Portofolio</a>
+            <a href="daftarlink.html">Daftar Link</a>
+        </nav>
+    </header>
+
+    <section class="portfolio-hero">
+        <div class="container portfolio-hero-box">
+            <div class="portfolio-hero-left">
+                <h1>Halo, Saya <span>Putri Nabila</span></h1>
+                <p class="lead">Seorang pelajar RPL yang fokus di Web Development, UI/UX, dan desain interaktif.
+                    Saya membuat website yang indah, fungsional, dan responsif.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/putri-nabila-widyastuti-894b96379/"
+                        target="_blank">LinkedIn</a>
+                    <a href="#about" class="btn">Start</a>
+                </div>
+            </div>
+            <div class="portfolio-hero-right">
+                <img src="assets/img/teman1.png" alt="Mockup karya Putri Nabila" class="portfolio-hero-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="about container" id="about">
+        <h2 class="about-text1">Tentang Saya</h2>
+        <p class="about-text">
+            Saya Putri Nabila, pelajar SMKN 2 Balikpapan jurusan Rekayasa Perangkat Lunak. Saya fokus pada pembuatan
+            antarmuka yang bersih,
+            pengalaman pengguna yang intuitif, dan pengembangan website yang responsif. Saya suka menggabungkan desain
+            dan logika agar hasil kerja berguna.
+        </p>
+    </section>
+
+    <section class="skills container" aria-label="Keahlian">
+        <h2>Keahlian</h2>
+        <div class="skills-grid">
+            <div class="skill">
+                <div class="icon">Python</div>
+                <p>Bahasa pemrograman serbaguna untuk backend, data, AI, dan otomasi.</p>
+            </div>
+            <div class="skill">
+                <div class="icon">HTML</div>
+                <p>Kerangka dasar struktur halaman web.</p>
+            </div>
+            <div class="skill">
+                <div class="icon">CSS</div>
+                <p>Mengatur tampilan, warna, ukuran, dan tata letak halaman.</p>
+            </div>
+            <div class="skill">
+                <div class="icon">JavaScript</div>
+                <p>Menambahkan interaksi & logika pada halaman web.</p>
+            </div>
+
+            <div class="skill">
+                <div class="icon">Laravel</div>
+                <p>Framework PHP untuk membangun web backend dengan cepat & rapi.</p>
+            </div>
+            <div class="skill">
+                <div class="icon">Bootstrap</div>
+                <p>Framework CSS siap pakai untuk desain responsif.</p>
+            </div>
+            <div class="skill">
+                <div class="icon">Figma</div>
+                <p>Alat desain UI/UX berbasis cloud untuk kolaborasi.</p>
+            </div>
+            <div class="skill">
+                <div class="icon">Dbdiagram</div>
+                <p>Rancangan database dari produk sebelum dibuat penuh.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects container" id="projects">
+        <h2>Proyek Terpilih</h2>
+        <p class="muted">Klik "Detail" untuk melihat deskripsi singkat tiap proyek.</p>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <img src="assets/img/proj1.jpg" alt="Project 1">
+                <div class="project-body">
+                    <h3> Pengelolaan Workshop</h3>
+                    <p class="muted">Situs Pengelolaan Workshop sebagai admin dan registrasi.</p>
+                    <!-- Modal trigger -->
+                    <label for="modal-1" class="btn">Detail</label>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="assets/img/proj2.jpg" alt="Project 2">
+                <div class="project-body">
+                    <h3>Point of Sale</h3>
+                    <p class="muted">Sistem tempat penjualan sederhanan berbasis Laravel.</p>
+                    <label for="modal-2" class="btn">Detail</label>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="assets/img/proj3.jpg" alt="Project 3">
+                <div class="project-body">
+                    <h3>Sekolah</h3>
+                    <p class="muted">Website sekolah sederhana meliputi profil, visi misi, dll.</p>
+                    <label for="modal-3" class="btn">Detail</label>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="assets/img/project1.png" alt="Project 4">
+                <div class="project-body">
+                    <h3>Sistem Informasi Barang</h3>
+                    <p class="muted">Website pengelolaan barang, serta laporan data barang.</p>
+                    <label for="modal-4" class="btn">Detail</label>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <input type="checkbox" id="modal-1" class="modal-toggle" />
+    <div class="modal">
+        <label for="modal-1" class="modal-overlay"></label>
+        <div class="modal-content">
+            <h3>Pengelolaan Workshop</h3>
+            <p>Situs Pengelolaan Workshop yang digunakan untuk registrasi peserta dan manajemen data oleh admin.
+                Memiliki fitur daftar peserta, jadwal kegiatan, dan laporan.</p>
+            <p><strong>Teknologi:</strong> HTML, CSS, JavaScript, Laravel</p>
+            <p><strong>Peran:</strong> Pengembangan fullstack & desain antarmuka.</p>
+            <label for="modal-1" class="btn">Tutup</label>
+        </div>
+    </div>
+
+    <input type="checkbox" id="modal-2" class="modal-toggle" />
+    <div class="modal">
+        <label for="modal-2" class="modal-overlay"></label>
+        <div class="modal-content">
+            <h3>Point of Sale</h3>
+            <p>Sistem tempat penjualan sederhana berbasis Laravel. Mendukung pencatatan transaksi, manajemen produk,
+                dan laporan penjualan.</p>
+            <p><strong>Teknologi:</strong> Laravel, Bootstrap, MySQL</p>
+            <p><strong>Peran:</strong> Backend developer & integrasi UI.</p>
+            <label for="modal-2" class="btn">Tutup</label>
+        </div>
+    </div>
+
+    <input type="checkbox" id="modal-3" class="modal-toggle" />
+    <div class="modal">
+        <label for="modal-3" class="modal-overlay"></label>
+        <div class="modal-content">
+            <h3>Sekolah</h3>
+            <p>Website sekolah sederhana yang memuat profil sekolah, visi misi, galeri foto, dan berita.
+                Dibuat untuk mempermudah publikasi informasi kepada siswa dan masyarakat.</p>
+            <p><strong>Teknologi:</strong> HTML, CSS, JavaScript</p>
+            <p><strong>Peran:</strong> Desain & implementasi frontend.</p>
+            <label for="modal-3" class="btn">Tutup</label>
+        </div>
+    </div>
+
+    <input type="checkbox" id="modal-4" class="modal-toggle" />
+    <div class="modal">
+        <label for="modal-4" class="modal-overlay"></label>
+        <div class="modal-content">
+            <h3>Sistem Informasi Barang</h3>
+            <p>Aplikasi pengelolaan barang yang mencatat stok, distribusi, dan membuat laporan data barang secara
+                otomatis.</p>
+            <p><strong>Teknologi:</strong> Laravel, Bootstrap, MySQL</p>
+            <p><strong>Peran:</strong> Pengembangan backend & desain UI.</p>
+            <label for="modal-4" class="btn">Tutup</label>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>MyProfile</h3>
+                <p>Website ini dibuat untuk menampilkan informasi pribadi, karya, dan galeri saya.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="navigasi">Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="galery.html">Galeri</a></li>
+                    <li><a href="portofolio.html">Portofolio</a></li>
+                    <li><a href="daftarlink.html">Daftar Link</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Kontak</h4>
+                <div class="social-links">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=putrinabilaw30@gmail.com" target="_blank">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://instagram.com/viieuw" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/putrinabilaw" target="_blank"><i
+                            class="fab fa-linkedin"></i></a>
+                    <br>
+                    <a href="https://github.com/putrinabilaaw?tab=projects" target="_blank"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100071406498542" target="_blank"><i
+                            class="fab fa-facebook"></i></a>
+                    <a href="https://www.youtube.com/@PutrinabilaW" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Putri Nabila. Dibuat dengan ❤ untuk tugas sekolah.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
